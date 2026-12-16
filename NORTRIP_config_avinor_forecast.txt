@@ -214,7 +214,7 @@ Specify gridding using file	0
 #----------------------------------------------------
 use_only_special_links_flag	2
 use_obs_as_receptors_flag  	0
-filename_NORTRIP_receptors 	/lustre/storeB/project/fou/kl/NORTRIP_Avinor/Runways_2/NORTRIP_measurements/all_airports_stationlist_api_3.txt
+filename_NORTRIP_receptors 	/lustre/storeB/project/fou/kl/NORTRIP_Avinor/Runways_2/NORTRIP_measurements/all_airports_stationlist_api_4.txt
 #/lustre/storeB/project/fou/kl/NORTRIP_Avinor/Runways_2/NORTRIP_measurements/pilot_airports_stationlist_api.txt
 #/lustre/storeB/project/fou/kl/NORTRIP_Avinor/Runways_1/NORTRIP_measurements/avinor_stationlist_api_20230127_oldID.txt
 #/home/elina/avinor_stationlist_api_20230127_oldID.txt
